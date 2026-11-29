@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="322" viewBox="0 0 820 322"
-     role="img" aria-label="Languages by commit weight: QML 33% · Python 25% · JavaScript 12% · Nix 12% · TypeScript 7% · Shell 7% · other 4%">
+     role="img" aria-label="Languages by commit weight: QML 32% · Python 26% · JavaScript 12% · Nix 12% · TypeScript 8% · Shell 7% · other 3%">
   <defs>
     <style>
       .head { font: 600 11px 'JetBrains Mono', ui-monospace, monospace; fill: #0EADCF; letter-spacing: 2px; }
@@ -12,63 +12,63 @@
 
   <rect width="820" height="322" fill="#03233A" rx="10" stroke="#254D6A" stroke-width="1"/>
   <text x="24" y="30" class="head">LANGUAGES&#160;BY&#160;COMMIT&#160;WEIGHT</text>
-  <text x="796" y="30" class="foot" text-anchor="end">845 commits · 15 repos · last 365 days</text>
+  <text x="796" y="30" class="foot" text-anchor="end">855 commits · 15 repos · last 365 days</text>
 
-  <!-- QML 32.7% -->
+  <!-- QML 32.4% -->
   <g opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.0s" fill="freeze"/>
-    <rect x="25.5" y="53.5" width="249.1" height="233.0" rx="6" fill="#0B5A70"/>
+    <rect x="25.5" y="53.5" width="246.9" height="233.0" rx="6" fill="#0B5A70"/>
     <text x="38.5" y="79.5" class="name" fill="#CBE0F0">qml</text>
-    <text x="38.5" y="97.5" class="pct" fill="#CBE0F0" opacity="0.75">32.7%</text>
+    <text x="38.5" y="97.5" class="pct" fill="#CBE0F0" opacity="0.75">32.4%</text>
   </g>
 
-  <!-- Python 25.5% -->
+  <!-- Python 25.6% -->
   <g opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.08s" fill="freeze"/>
-    <rect x="277.6" y="53.5" width="193.7" height="233.0" rx="6" fill="#0E7D99"/>
-    <text x="290.6" y="79.5" class="name" fill="#CBE0F0">python</text>
-    <text x="290.6" y="97.5" class="pct" fill="#CBE0F0" opacity="0.75">25.5%</text>
+    <rect x="275.4" y="53.5" width="194.5" height="233.0" rx="6" fill="#0E7D99"/>
+    <text x="288.4" y="79.5" class="name" fill="#CBE0F0">python</text>
+    <text x="288.4" y="97.5" class="pct" fill="#CBE0F0" opacity="0.75">25.6%</text>
   </g>
 
-  <!-- JavaScript 12.1% -->
+  <!-- JavaScript 12.0% -->
   <g opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.16s" fill="freeze"/>
-    <rect x="474.3" y="53.5" width="180.1" height="117.8" rx="6" fill="#0EADCF"/>
-    <text x="487.3" y="79.5" class="name" fill="#CBE0F0">javascript</text>
-    <text x="487.3" y="97.5" class="pct" fill="#CBE0F0" opacity="0.75">12.1%</text>
+    <rect x="472.9" y="53.5" width="181.0" height="116.1" rx="6" fill="#0EADCF"/>
+    <text x="485.9" y="79.5" class="name" fill="#CBE0F0">javascript</text>
+    <text x="485.9" y="97.5" class="pct" fill="#CBE0F0" opacity="0.75">12.0%</text>
   </g>
 
-  <!-- Nix 11.6% -->
+  <!-- Nix 11.8% -->
   <g opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.24s" fill="freeze"/>
-    <rect x="474.3" y="174.3" width="180.1" height="112.2" rx="6" fill="#3FCDE8"/>
-    <text x="487.3" y="200.3" class="name" fill="#01121F">nix</text>
-    <text x="487.3" y="218.3" class="pct" fill="#01121F" opacity="0.75">11.6%</text>
+    <rect x="472.9" y="172.6" width="181.0" height="113.9" rx="6" fill="#3FCDE8"/>
+    <text x="485.9" y="198.6" class="name" fill="#01121F">nix</text>
+    <text x="485.9" y="216.6" class="pct" fill="#01121F" opacity="0.75">11.8%</text>
   </g>
 
-  <!-- TypeScript 7.4% -->
+  <!-- TypeScript 7.5% -->
   <g opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.32s" fill="freeze"/>
-    <rect x="657.4" y="53.5" width="137.1" height="93.8" rx="6" fill="#7FE3F5"/>
-    <text x="670.4" y="79.5" class="name" fill="#01121F">typescript</text>
-    <text x="670.4" y="97.5" class="pct" fill="#01121F" opacity="0.75">7.4%</text>
+    <rect x="656.9" y="53.5" width="137.6" height="94.3" rx="6" fill="#7FE3F5"/>
+    <text x="669.9" y="79.5" class="name" fill="#01121F">typescript</text>
+    <text x="669.9" y="97.5" class="pct" fill="#01121F" opacity="0.75">7.5%</text>
   </g>
 
   <!-- Shell 7.2% -->
   <g opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.4s" fill="freeze"/>
-    <rect x="657.4" y="150.3" width="91.1" height="136.2" rx="6" fill="#BFF2FB"/>
-    <text x="670.4" y="176.3" class="name" fill="#01121F">shell</text>
-    <text x="670.4" y="194.3" class="pct" fill="#01121F" opacity="0.75">7.2%</text>
+    <rect x="656.9" y="150.8" width="91.8" height="135.7" rx="6" fill="#BFF2FB"/>
+    <text x="669.9" y="176.8" class="name" fill="#01121F">shell</text>
+    <text x="669.9" y="194.8" class="pct" fill="#01121F" opacity="0.75">7.2%</text>
   </g>
 
   <!-- other 3.5% -->
   <g opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.48s" fill="freeze"/>
-    <rect x="751.5" y="150.3" width="43.0" height="136.2" rx="6" fill="#254D6A"/>
-    <text x="776.5" y="278.5" class="mini" fill="#8295A0" transform="rotate(-90 776.5 278.5)">other 4%</text>
+    <rect x="751.7" y="150.8" width="42.8" height="135.7" rx="6" fill="#254D6A"/>
+    <text x="776.6" y="278.5" class="mini" fill="#8295A0" transform="rotate(-90 776.6 278.5)">other 3%</text>
   </g>
 
-  <text x="24" y="310" class="foot">other: css · glsl · html · c++ · makefile · +11 more</text>
+  <text x="24" y="310" class="foot">other: css · html · glsl · c++ · makefile · +11 more</text>
   <text x="796" y="310" class="foot" text-anchor="end">area = commits × language mix</text>
 </svg>
